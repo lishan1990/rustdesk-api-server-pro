@@ -1,9 +1,0 @@
-name: Actions Dispatch Probe
-on:
-  workflow_dispatch:
-jobs:
-  probe:
-    runs-on: ubuntu-latest
-    steps:
-      - name: echo
-        run: echo "dispatch probe ok"
